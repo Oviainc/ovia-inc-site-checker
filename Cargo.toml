@@ -1,0 +1,14 @@
+[package]
+name = "ovia-inc-site-checker"
+version = "0.1.0"
+edition = "2021"
+description = "One-binary site preflight: favicon set and tags, broken local links, and copy basics."
+license = "MIT"
+
+[[bin]]
+name = "ovia-inc-site-check"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+strip = true
